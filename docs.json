@@ -26,14 +26,18 @@
         "group": "Topics",
         "pages": [
           "topics/automotive",
+          "topics/home-services",
           "topics/pets",
           "topics/professional-services",
-          "topics/retail"
+          "topics/restaurants",
+          "topics/retail",
+          "topics/health-wellness"
         ]
       },
       {
         "group": "Areas",
         "pages": [
+          "areas/durham",
           "areas/fort-collins",
           "areas/rochester-mn"
         ]
